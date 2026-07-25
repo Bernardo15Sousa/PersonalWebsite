@@ -9,7 +9,7 @@ const bL=[
   {t:'<span class="t-gr">[✓]</span> DFIR toolkit mounted at /opt/athar',d:600},
   {t:'<span class="t-gr">[✓]</span> Fortinet stack configured',d:710},
   {t:'<span class="t-yl">[→]</span> Starting desktop for <b>bernardo@kali</b>...',d:880},
-  {t:'<span class="t-tx w3">→ <b class="t-tb">Bernardo Sousa</b> · DFIR & Cybersecurity · Open to hybrid (PT) / remote (EU)</span>',d:1050},
+  {t:'<span class="t-tx w3">→ <b class="t-tb">Bernardo Sousa</b> · Incident Response & DFIR · Open to hybrid (PT) / remote (EU)</span>',d:1050},
 ];
 const bEl=document.getElementById('bootC'),bS=document.getElementById('boot');
 bL.forEach(l=>{setTimeout(()=>{const d=document.createElement('div');d.className='bl';d.innerHTML=l.t;bEl.appendChild(d);requestAnimationFrame(()=>d.classList.add('show'))},l.d)});
@@ -42,7 +42,7 @@ const W={
   about:{title:'bernardo@kali:~/about_me.txt',icon:'about',label:'about_me.txt',
     html:`<div class="mb1"><span class="pr">bernardo@kali</span>:<span class="pa">~</span>$ <span class="fl">cat</span> about_me.txt</div>
 <div class="ch">Bernardo Sousa</div>
-<p class="ct"><b>Cybersecurity Engineer</b> with ~5 years of experience across SOC operations and Security Engineering. My focus is <b>DFIR and Incident Response</b>: understanding how attacks happen and how to take them apart.</p>
+<p class="ct"><b>Incident responder</b> with ~5 years across SOC operations and Security Engineering — <b>200+ incidents triaged to eradication</b>, from phishing and account compromise to rogue-device intrusion. My focus is <b>DFIR</b>: taking an attack apart and reconstructing exactly what happened.</p>
 <div class="fg"><div class="fi"><div class="fi-k">Location</div><div class="fi-v">Porto, Portugal</div></div><div class="fi"><div class="fi-k">Currently at</div><div class="fi-v">Ascendi</div></div><div class="fi"><div class="fi-k">Focus</div><div class="fi-v">DFIR · Security Eng.</div></div><div class="fi"><div class="fi-k">Open source</div><div class="fi-v">@cycurity</div></div><div class="fi ac gcf"><div class="fi-k">Fortinet Ultimate Fabric Challenge</div><div class="fi-v">1st place, 2nd edition</div><div class="fi-s">2× participant · 2nd place in 1st edition</div></div></div>
 <hr class="cdiv">
 <p class="ct">What got me into cybersecurity was <b>Digital Forensics and Incident Response</b>. Reconstructing an attack, piecing together what happened and following the attacker's logic, is the part I find genuinely interesting.</p>
@@ -64,11 +64,10 @@ const W={
       <div class="tl-r">Security Engineer</div>
     </div>
     <div class="tl-p"><div class="tl-pi">
-      <p>I run security engineering across the environment: detection engineering, system hardening, and security architecture, from endpoint and network through to identity and access control.</p>
-      <p>I designed the tiered admin model and segmented privilege by access level, so least-privilege is enforced org-wide. I own the certificate lifecycle (PKI), the VPN infrastructure, and user access governance. On cross-functional projects I'm the internal security advisor: I set the security requirements and run the risk assessments before anything ships, and I support the ISO 27001 effort on policy, controls, and audit readiness.</p>
-      <p>I plan the internal tabletop exercises that test our incident response, and I run the phishing simulations and awareness campaigns for non-technical teams. Day to day also covers incident response, vulnerability management, and the security posture across a distributed infrastructure.</p>
-      <div class="tl-built"><b>Built:</b> the tiered admin account model and privilege segregation now enforced across the organisation.</div>
-      <div class="tl-pills"><span class="tl-pill">IAM</span><span class="tl-pill">PKI</span><span class="tl-pill">VPN</span><span class="tl-pill">Detection Engineering</span><span class="tl-pill">ISO 27001</span><span class="tl-pill">Incident Response</span><span class="tl-pill">Tabletop</span><span class="tl-pill">Phishing Simulation</span></div>
+      <p>At Ascendi I handled over 200 security incidents end to end — triage, containment, eradication, and post-incident review. The case load covered phishing campaigns, admin account compromise, and rogue device intrusion.</p>
+      <p>Alongside incident response I helped build the internal SOC: writing operational playbooks, configuring alerting, and engineering 500+ detection rules across SIEM and EDR platforms mapped to MITRE ATT&amp;CK. I also ran proactive threat hunts across endpoint and network telemetry, looking for attacker behaviour that automated detection hadn't surfaced.</p>
+      <p>On the tooling side I managed the full stack — EDR, AV, SIEM, Security Mail Gateway, Firewall, WAF, and load balancer — and acted as internal security advisor on infrastructure and software projects, defining requirements and running risk assessments before anything shipped.</p>
+      <div class="tl-pills"><span class="tl-pill">Incident Response</span><span class="tl-pill">SOC</span><span class="tl-pill">Detection Engineering</span><span class="tl-pill">MITRE ATT&amp;CK</span><span class="tl-pill">Threat Hunting</span><span class="tl-pill">SIEM</span><span class="tl-pill">EDR</span><span class="tl-pill">Risk Assessment</span></div>
     </div></div>
   </div>
   <div class="tl-node">
@@ -78,8 +77,9 @@ const W={
       <div class="tl-r">SOC Consultant</div>
     </div>
     <div class="tl-p"><div class="tl-pi">
-      <p>I joined as a Tier 1 SOC analyst and worked up to Tier 3. I handled incident detection and response, threat hunting, and security analysis across a broad portfolio of clients spanning different industries.</p>
-      <div class="tl-built"><b>Did:</b> worked a large-scale incident response with multiple coordinated teams, running monitoring and live response through the night as new attacker activity surfaced.</div>
+      <p>I joined S21sec as a Tier 1 intern, handling initial triage and first-level incident analysis. When the internship ended I moved into Tier 2, where the work shifted to more complex cases across a wider platform surface: Microsoft Defender, Sentinel, QRadar, FortiSIEM, ArcSight, and others, serving clients across multiple industries.</p>
+      <p>After eight months at Tier 2 I moved to Tier 3, taking on seven clients directly — building detection rules, improving service coverage, and running the full scope of L3 engineering in a managed SOC. The client portfolio ranged from banking to critical infrastructure.</p>
+      <p>One of the more intense engagements was a large-scale incident requiring coordinated response across multiple teams. I ran monitoring and live response through the night as new attacker activity kept surfacing, adapting in real time as the situation developed.</p>
       <div class="tl-pills"><span class="tl-pill">SOC</span><span class="tl-pill">Threat Hunting</span><span class="tl-pill">Incident Response</span><span class="tl-pill">Detection</span><span class="tl-pill">Log Analysis</span></div>
     </div></div>
   </div>
@@ -88,7 +88,7 @@ const W={
   certs:{title:'bernardo@kali:~/certifications.sh',icon:'certs',label:'certifications.sh',
     html:`<div class="mb1"><span class="pr">bernardo@kali</span>:<span class="pa">~</span>$ <span class="fl">./</span>certifications.sh</div>
 <div class="ch">Certifications</div>
-<div class="cg"><div class="cc"><div class="cc-a">CEH</div><div class="cc-n">Certified Ethical Hacker — EC-Council · ISEP Academy</div><span class="cc-s d">Training done</span></div><div class="cc"><div class="cc-a">CHFI</div><div class="cc-n">Computer Hacking Forensic Investigator — EC-Council · ISEP Academy</div><span class="cc-s d">Training done</span></div><div class="cc"><div class="cc-a">BTL1</div><div class="cc-n">Blue Team Labs Level 1 — Security Blue Team</div><span class="cc-s d">Certified</span></div><div class="cc"><div class="cc-a">CCD</div><div class="cc-n">Certified CyberDefender — CyberDefenders</div><span class="cc-s w">In progress</span></div></div>`},
+<div class="cg"><div class="cc"><div class="cc-a">CEH</div><div class="cc-n">Certified Ethical Hacker — EC-Council · ISEP Academy</div><span class="cc-s d">Training done</span></div><div class="cc"><div class="cc-a">CHFI</div><div class="cc-n">Computer Hacking Forensic Investigator — EC-Council · ISEP Academy</div><span class="cc-s d">Training done</span></div><div class="cc"><div class="cc-a">BTL1</div><div class="cc-n">Blue Team Labs Level 1 — Security Blue Team</div><span class="cc-s d">Certified</span></div><div class="cc"><div class="cc-a">CCD</div><div class="cc-n">Certified CyberDefender — CyberDefenders</div><span class="cc-s w">In progress</span></div><div class="cc"><div class="cc-a">GCFA</div><div class="cc-n">GIAC Certified Forensic Analyst — SANS / GIAC</div><span class="cc-s w">In progress</span></div></div>`},
 
   tools:{title:'bernardo@kali:~/toolstack.yml',icon:'tools',label:'toolstack.yml',
     html:`<div class="mb1"><span class="pr">bernardo@kali</span>:<span class="pa">~</span>$ <span class="fl">cat</span> toolstack.yml</div>
@@ -184,9 +184,7 @@ const W={
 <a href="https://github.com/Bernardo15Sousa/Personal/actions" target="_blank" rel="noopener" class="lb lb-gh">${svgGh} View the pipeline runs →</a>
 <hr class="cdiv">
 <div class="ch">Challenge</div>
-<p class="ct">This site has <b>3 independent hidden flags</b>, each hidden a different way. Can you find them all?</p>
-<p class="ct"><span class="cm">Hint: one's in the source, one's in the terminal, one's in the response headers.</span></p>
-<p class="ct">Flag format: <span class="fl">flag{...}</span>. Found all three? Email them in.</p>
+<p class="ct">This site has <b>3 independent hidden flags</b>, each hidden a different way. Can you find them all?</p><p class="ct">Flag format: <span class="fl">flag{...}</span>. Found all three? Email them in.</p>
 <a href="mailto:${CONTACT_EMAIL}?subject=CTF%20Flag%20Submission" class="lb lb-gh">Submit by email →</a>`},
 
   toolkit:{title:'bernardo@kali:~/toolkit.sh',icon:'toolkit',label:'toolkit.sh',init:()=>initToolkit(),
@@ -382,20 +380,8 @@ function addPrompt(sc){
 const md5=s=>forge.md.md5.create().update(s,'utf8').digest().toHex();
 const esc=s=>s.replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 
-// ── CTF flags ────────────────────────────────────────────────────────────────
-// Three independent flags, each found a different way:
-//   1. source  — base64 in the HTML comment at the bottom of index.html
-//   2. terminal — undocumented sequence: unlock → shadow → decode
-//   3. headers  — the X-Challenge response header (curl handler + note below)
-//
-// The X-Challenge header is NOT set here — GitHub Pages serves static files and
-// a page can't set its own response headers. It is configured MANUALLY in
-// Cloudflare → Rules → Transform Rules → Modify Response Header, as a static
-// header on all requests to bernardo-sousa.com:
-//     X-Challenge: ZmxhZ3tzM2N1cjF0eV8xc180X20xbmRzM3R9
-// which base64-decodes to flag{s3cur1ty_1s_4_m1nds3t}. The `curl` command below
-// only *simulates* the response for players without a shell — keep the two in
-// sync: if you change the flag, update both this constant and the Cloudflare rule.
+// Cloudflare Transform Rule mirrors XCHALLENGE_B64 as the X-Challenge response
+// header on bernardo-sousa.com — keep both in sync if you rotate it.
 let ctfLevel=0;
 const SHADOW_B64='ZmxhZ3t0M3JtMW40bF93MXo0cmR9';
 const XCHALLENGE_B64='ZmxhZ3tzM2N1cjF0eV8xc180X20xbmRzM3R9';
